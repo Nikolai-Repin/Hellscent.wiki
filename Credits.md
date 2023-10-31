@@ -17,9 +17,7 @@ Interactables Development
 > Lead - Jack Nieman
 >>  Developers - Domingo Morales, Alexander Knotwell
 
-NPC AI
-> Lead - Nikolai Repin
->>  Developers - Alexander Knotwell
+
 # Art
 # Pathfinding
 
