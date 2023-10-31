@@ -1,4 +1,3 @@
-# Developers
 Story Board
 > Lead - Alexander Minascurta
 
@@ -16,8 +15,3 @@ Sprite Animation
 Interactables Development
 > Lead - Jack Nieman
 >>  Developers - Domingo Morales, Alexander Knotwell
-
-
-# Art
-# Pathfinding
-
