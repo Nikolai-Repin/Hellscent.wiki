@@ -14,4 +14,4 @@ Sprite Animation
 
 Interactables Development
 > Lead - Jack Nieman
->>  Developers - Domingo Morales, Alexander Knotwell
+>>  Developers - Domingo Morales, Alexander Knotwell, Nikolai Repin
